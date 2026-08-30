@@ -1,23 +1,27 @@
 import type { Project } from "@/types";
 
 export const projects: Project[] = [
-    {
-        id: "loghorizon",
-        title: "LogHorizon",
-        tagline: "Full-stack cross-media content discovery platform (Void Codex UI)",
-        description:
-            "A cross-media content management and discovery platform for Anime, Manga, Movies, and TV, built around a personalized recommendation engine and a premium dark-mode design system called the Void Codex. Automates metadata ingestion from Jikan (MyAnimeList) and TMDB.",
-        stack: ["React", "Vite", "Express", "Prisma", "PostgreSQL", "Supabase", "Three.js", "Tailwind CSS"],
-        highlights: [
-            "Weighted recommendation engine scored on Genre, Mood, and Theme preference vectors",
-            "Automated Jikan + TMDB ingestion pipeline for Anime/Manga/Movie/TV metadata",
-            "Community layer: watch parties, Discord syndication, and a 15-achievement system",
-            "Three.js/WebGL/OGL animated backgrounds (Hyperspeed, GridScan, Radar)",
-        ],
-        repoUrl: "https://github.com/azan-wasty/LogHorizon",
-        featured: true,
-        image: "/projects/image.png",
-    },
+   {
+    id: "loghorizon",
+    title: "LogHorizon",
+    tagline: "Full-stack cross-media content discovery platform (Void Codex UI)",
+    description:
+        "A cross-media content management and discovery platform for Anime, Manga, Movies, and TV, built around a personalized recommendation engine and a premium dark-mode design system called the Void Codex. Automates metadata ingestion via AniList (anime/manga) and TMDB (movies/TV), layered with a full community system — events, friends, reviews, and an activity feed.",
+    stack: ["React", "Vite", "Express", "Prisma", "PostgreSQL", "Supabase", "Three.js", "Tailwind CSS", "React Router", "TanStack Query"],
+    highlights: [
+        "Multi-signal recommendation engine: weighted Genre/Mood/Theme tag scoring, freshness and rating bonuses, category diversity, and library-aware boosting",
+        "Automated AniList + TMDB metadata ingestion pipeline for Anime, Manga, Movies, and TV",
+        "Community layer: friends, reviews, activity feed with reactions/comments, Discord-integrated event hosting with admin approval",
+        "Per-title community curation: users submit Discord server and subreddit recommendations for each piece of content",
+        "Parent/child content relationships for sequels, prequels, and adaptations",
+        "Unified admin panel for role management (User/Admin) and content curation",
+        "15 named achievements (First Blood, Otaku, Binge Watcher, Elite, etc.) with a retractable, responsive sidebar",
+        "Three.js/WebGL/OGL animated backgrounds (Hyperspeed, GridScan, Radar)",
+    ],
+    repoUrl: "https://github.com/azan-wasty/LogHorizon",
+    featured: true,
+    image: "/projects/image.png",
+},
     {
     id: "medbay",
     title: "MedBAY",
