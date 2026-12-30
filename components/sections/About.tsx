@@ -23,11 +23,11 @@ export function About() {
               </div>
               <div>
                 <dt className="text-signal-yellow">Focus</dt>
-                <dd className="text-text-dim">Full-stack + Data Science</dd>
+                <dd className="text-text-dim">Data Science + Full-stack</dd>
               </div>
               <div>
-                <dt className="text-signal-yellow">Status</dt>
-                <dd className="text-text-dim">Currently interning — Oriental Nippon Development </dd>
+                <dt className="text-signal-yellow">Experience</dt>
+                <dd className="text-text-dim">Software development intern, Oriental Nippon Medical (Jul–Sep 2026)</dd>
               </div>
             </dl>
           </div>

@@ -1,6 +1,54 @@
 import type { Project } from "@/types";
 
 export const projects: Project[] = [
+    {
+        id: "spotify-medallion",
+        title: "Spotify Medallion Pipeline",
+        tagline: "Lakehouse pipeline behind a Spotify Wrapped-style dashboard",
+        description:
+            "A team-of-two data engineering project that moves music-listening data through Landing, Bronze, Silver and Gold layers on Databricks and Delta Lake, ending in Power BI. It runs on synthetic listeners, pseudonymized real exports and live API pulls.",
+        stack: ["Python", "PySpark", "Databricks", "Delta Lake", "Power BI"],
+        highlights: [
+            "565k+ rows in the listening fact table, modeled as a star schema",
+            "Idempotent runs: unchanged files are skipped by SHA-256 hash",
+            "Bad records are quarantined, with an audit log for every pipeline run",
+        ],
+        repoUrl: "https://github.com/azan-wasty/spotify-medallion-pipeline",
+        featured: true,
+        image: "/projects/spotify.png",
+    },
+    {
+        id: "sentence-roles",
+        title: "Medical Sentence-Role Classifier",
+        tagline: "Biomedical transformers vs. classical ML on PubMed 20k RCT",
+        description:
+            "A team research project that labels each sentence of a clinical trial abstract as background, objective, methods, results or conclusions, and compares TF-IDF models with fine-tuned biomedical transformers.",
+        stack: ["Python", "PyTorch", "Hugging Face", "scikit-learn", "XGBoost"],
+        highlights: [
+            "PubMedBERT with position conditioning: 91.4% test accuracy, 0.87 macro F1",
+            "Adding sentence position lifted logistic regression from 0.76 to 0.83 macro F1",
+            "Includes error analysis and a bias and fairness audit",
+        ],
+        repoUrl: "https://github.com/azan-wasty/Sentence-Role-Classification-in-Medical-Abstracts-Bio_ClinicalBERT-vs.-Classical-ML",
+        featured: true,
+    },
+    {
+        id: "lyrify",
+        title: "Lyrify",
+        tagline: "Live word-by-word lyrics on your Windows desktop",
+        description:
+            "A free, open-source Windows app that shows synced lyrics behind your desktop icons for whatever is playing in Spotify, Apple Music, YouTube Music, Tidal or the browser.",
+        stack: ["Python", "pywebview", "WinRT", "JavaScript"],
+        highlights: [
+            "Word-by-word timing, estimated where real timing is unavailable",
+            "Five display modes and 17 lyric styles, plus custom themes",
+            "Works offline for songs already played",
+        ],
+        repoUrl: "https://github.com/azan-wasty/Lyrify",
+        liveUrl: "https://lyrify-nine.vercel.app",
+        featured: true,
+        image: "/projects/lyrify.png",
+    },
    {
     id: "loghorizon",
     title: "LogHorizon",
@@ -53,7 +101,7 @@ export const projects: Project[] = [
             "NeonButton with a clip-path slice glitch hover animation, supporting both Link and onClick modes",
             "Self-hosted Cyberpunk.ttf headings + Blender Pro body/display via next/font/local, fully data-driven from src/lib/data/",
         ],
-        repoUrl: "https://github.com/azan-wasty/Portofolio-web",
+        repoUrl: "https://github.com/azan-wasty/Cyberpunk-portofolio-web",
         featured: true,
         image: "/projects/cyberpunk-web.png",
     },

@@ -10,6 +10,7 @@ const GROUP_ICONS: Record<string, typeof Code2> = {
   frontend: LayoutTemplate,
   backend: Server,
   data: Database,
+  "data-engineering": Database,
   tools: Wrench,
   coursework: GraduationCap,
 };

@@ -6,9 +6,9 @@ export const profile = {
     University: "FAST NUCES",
     location: "Lahore, Pakistan",
     summary:
-        "Second-year Data Science student and full-stack developer. Currently interning at Oriental Nippon Development.",
+        "Third-year Data Science student and full-stack developer, building data pipelines, ML models and web products.",
     longBio:
-        "I build full-stack products end to end and have deployed accurate ML models. Most of my personal work centers on ML , Management Systems , Community Driven Apps. I try to build stuff that people and most importantly I'd like to use.",
+        "I build full-stack products, data pipelines and ML models end to end. Most of my work centers on data, ML, management systems and community-driven apps. I try to build stuff that people and most importantly I'd like to use.",
 };
 
 export const navLinks: NavLink[] = [

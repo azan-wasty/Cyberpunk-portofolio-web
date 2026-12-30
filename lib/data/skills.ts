@@ -3,7 +3,7 @@ export const skillGroups: SkillGroup[] = [
     {
         id: "programming-languages",
         label: "Programming Languages",
-        skills: ["Python", "TypeScript", "JavaScript", "C++", "C", "Assembly (x86)"],
+        skills: ["Python", "TypeScript", "JavaScript", "C++", "C", "SQL", "Assembly (x86)"],
         accent: "yellow",
     },
     {
@@ -21,8 +21,14 @@ export const skillGroups: SkillGroup[] = [
     {
         id: "data",
         label: "Data & ML",
-        skills: ["Python", "Pandas", "Scikit-learn", "PostgreSQL", "MSSQL"],
+        skills: ["Pandas", "Scikit-learn", "XGBoost", "PyTorch", "Hugging Face", "librosa", "Streamlit", "PostgreSQL", "MSSQL"],
         accent: "yellow",
+    },
+    {
+        id: "data-engineering",
+        label: "Data Engineering & BI",
+        skills: ["PySpark", "Databricks", "Delta Lake", "Medallion Architecture", "Star & Snowflake Schemas", "Power BI"],
+        accent: "cyan",
     },
     {
         id: "tools",
@@ -33,7 +39,7 @@ export const skillGroups: SkillGroup[] = [
     {
         id: "coursework",
         label: "Relevant Coursework",
-        skills: ["Programming Fundamentals", "Object Oriented Programming", "Data Structures & Algorithms", "Database Management Systems", "Data Science", "Software Engineering", "Operating Systems", "Computer Organization & Assembly Language"],
+        skills: ["Programming Fundamentals", "Object Oriented Programming", "Data Structures & Algorithms", "Database Management Systems", "Data Science", "Software Engineering", "Operating Systems", "Computer Organization & Assembly Language", "Artificial Intelligence", "Data Warehousing & BI", "Data Analysis & Visualization", "Design & Analysis of Algorithms"],
         accent: "red",
     },
 ];
